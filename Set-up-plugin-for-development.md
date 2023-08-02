@@ -42,10 +42,10 @@ To make sure the plugin doesn't get downloaded and allows local development, add
 
 ```json
 "repositories": [
-{
-"type": "path",
-"url": "addons/stack83/statamic-chatgpt-integration"
-}
+    {
+        "type": "path",
+        "url": "addons/stack83/statamic-chatgpt-integration"
+    }
 ]
 ```
 
